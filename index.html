@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 
@@ -5,47 +6,63 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#080b14" />
+
   <title>أحمد حمدي | Auvytrona</title>
 
-  <!-- Auvytrona browser and home-screen icons -->
-  <link rel="icon" href="./favicon.ico?v=3" sizes="any" />
-  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png?v=3" />
-  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=3" />
-  <meta name="description" content="الموقع الشخصي لأحمد حمدي ومؤسس شركة Auvytrona للتكنولوجيا والحلول الرقمية." />
+  <meta name="description" content="الموقع الرسمي لشركة Auvytrona للتكنولوجيا والحلول الرقمية." />
+
+  <!-- شعار الموقع بجانب العنوان في المتصفح -->
+  <link rel="icon" type="image/webp" href="./auvytrona-logo.webp" />
+  <link rel="shortcut icon" href="./auvytrona-logo.webp" />
+  <link rel="apple-touch-icon" href="./auvytrona-logo.webp" />
+
+  <!-- الخطوط -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="company.css" />
-  <link rel="stylesheet" href="auvytrona.css?v=3" />
+
+  <!-- ملفات التصميم -->
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="./company.css" />
+  <link rel="stylesheet" href="./auvytrona.css" />
 </head>
 
 <body>
+
   <div class="site-background-image" aria-hidden="true"></div>
   <div class="background-glow glow-one"></div>
   <div class="background-glow glow-two"></div>
 
+  <!-- Header -->
   <header class="header">
     <nav class="nav container">
+
       <a href="#home" class="brand" aria-label="Auvytrona - الصفحة الرئيسية">
-<img
+
+        <!-- شعار الشركة بجانب الاسم -->
+        <img
           class="navbar-logo"
-          src="./auvytrona-mark.webp"
+          src="./auvytrona-logo.webp"
           alt="شعار Auvytrona"
           width="46"
           height="46"
           loading="eager"
           decoding="async"
-        />       <span class="brand-text">
+        />
+
+        <span class="brand-text">
           <span class="brand-name">Auvytrona</span>
           <span class="brand-caption">BUILD BEYOND LIMITS</span>
         </span>
-      </a>
-      
-      <button class="menu-toggle" aria-label="فتح القائمة" aria-expanded="false">
 
-        <span></span><span></span><span></span>
+      </a>
+
+      <button class="menu-toggle" aria-label="فتح القائمة" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
       </button>
+
       <ul class="nav-links">
         <li><a href="#about">من أنا</a></li>
         <li><a href="#skills">مهاراتي</a></li>
@@ -55,78 +72,131 @@
         <li><a href="#contact">تواصل معي</a></li>
         <li><a href="#social">قنواتنا</a></li>
       </ul>
+
     </nav>
   </header>
 
   <main id="home">
+
+    <!-- Hero -->
     <section class="hero container">
+
       <div class="hero-content">
-        <p class="eyebrow">Auvytrona <span aria-hidden="true">/</span> BUILD BEYOND LIMITS</p>
-        <h1>أحوّل الأفكار إلى <span class="gradient-text">تجارب رقمية</span> تستحق أن تُرى.</h1>
-        <p class="hero-tagline">مطور ويب، وصانع مشاريع رقمية.</p>
-        <p class="hero-text">
-          أنا أحمد حمدي، مطور ومؤسس Auvytrona. أعمل على بناء المواقع والمنصات والتجارب التفاعلية، وأسعى من خلال الشركة إلى تحويل الأفكار الرقمية إلى مشروعات عملية ومبتكرة.
+
+        <p class="eyebrow">
+          Auvytrona <span aria-hidden="true">/</span> BUILD BEYOND LIMITS
         </p>
+
+        <h1>
+          أحوّل الأفكار إلى
+          <span class="gradient-text">تجارب رقمية</span>
+          تستحق أن تُرى.
+        </h1>
+
+        <p class="hero-tagline">مطور ويب، وصانع مشاريع رقمية.</p>
+
+        <p class="hero-text">
+          أنا أحمد حمدي، مطور ومؤسس Auvytrona.
+          أعمل على بناء المواقع والمنصات والتجارب التفاعلية،
+          وأسعى من خلال الشركة إلى تحويل الأفكار الرقمية
+          إلى مشروعات عملية ومبتكرة.
+        </p>
+
         <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">شاهد مشاريعي <span aria-hidden="true">←</span></a>
-          <a href="#contact" class="btn btn-secondary">تواصل معي</a>
+          <a href="#projects" class="btn btn-primary">
+            شاهد مشاريعي <span aria-hidden="true">←</span>
+          </a>
+
+          <a href="#contact" class="btn btn-secondary">
+            تواصل معي
+          </a>
         </div>
+
       </div>
 
       <div class="hero-visual">
         <div class="profile-card">
+
           <div class="profile-orbit orbit-one"></div>
           <div class="profile-orbit orbit-two"></div>
           <div class="profile-orbit orbit-three"></div>
+
           <div class="profile-shape shape-one"></div>
           <div class="profile-shape shape-two"></div>
           <div class="profile-shape shape-three"></div>
+
           <div class="profile-dot dot-one"></div>
           <div class="profile-dot dot-two"></div>
           <div class="profile-dot dot-three"></div>
           <div class="profile-dot dot-four"></div>
+
+          <!-- شعار Auvytrona الرئيسي -->
           <div class="profile-images company-logo-wrap">
-            <img class="profile-image company-logo" src="./auvytrona-logo.webp" alt="شعار شركة Auvytrona" fetchpriority="high" decoding="async" />
+            <img
+              class="profile-image company-logo"
+              src="./auvytrona-logo.webp"
+              alt="شعار شركة Auvytrona"
+              fetchpriority="high"
+              decoding="async"
+            />
           </div>
+
           <h2>أحمد حمدي</h2>
           <p>مطور رقمي ومؤسس Auvytrona</p>
+
           <div class="tech-tags">
             <span>HTML</span>
             <span>CSS</span>
             <span>JavaScript</span>
             <span>Godot</span>
           </div>
+
         </div>
       </div>
+
     </section>
 
+    <!-- About -->
     <section id="about" class="section container">
+
       <div class="section-heading">
         <p class="eyebrow">من أنا</p>
         <h2>مطور مهتم بتحويل الأفكار إلى مشاريع رقمية مفيدة.</h2>
       </div>
+
       <div class="about-grid">
+
         <div class="card">
           <h3>نبذة عني</h3>
           <p>
-            أنا أحمد حمدي، مطور ومهتم بالتقنية. أتعلم البرمجة وتطوير المواقع والألعاب منذ أكثر من أربع سنوات، وأسعى باستمرار لتطوير مهاراتي وتنفيذ مشروعات عملية.
+            أنا أحمد حمدي، مطور ومهتم بالتقنية.
+            أتعلم البرمجة وتطوير المواقع والألعاب منذ أكثر من أربع سنوات،
+            وأسعى باستمرار لتطوير مهاراتي وتنفيذ مشروعات عملية.
           </p>
         </div>
+
         <div class="card">
           <h3>ما أعمل عليه</h3>
           <p>
-            أركز على تطوير مواقع الويب والمنصات التعليمية والتجارب التفاعلية، مع الاهتمام بأن تكون سهلة الاستخدام وتخدم الفكرة. ومن خلال شركتي Auvytrona أعمل على تحويل أفكار المشاريع إلى منتجات رقمية.
+            أركز على تطوير مواقع الويب والمنصات التعليمية والتجارب التفاعلية،
+            مع الاهتمام بأن تكون سهلة الاستخدام وتخدم الفكرة.
+            ومن خلال شركتي Auvytrona أعمل على تحويل أفكار المشاريع إلى منتجات رقمية.
           </p>
         </div>
+
       </div>
     </section>
 
+    <!-- Skills -->
     <section id="skills" class="section container">
+
       <div class="section-heading">
         <p class="eyebrow">مهاراتي</p>
         <h2>التقنيات التي أستخدمها لبناء المواقع والتجارب الرقمية.</h2>
       </div>
+
       <div class="skills-grid">
+
         <div class="skill-card">
           <h3>لغات البرمجة</h3>
           <ul>
@@ -136,6 +206,7 @@
             <li>GDScript</li>
           </ul>
         </div>
+
         <div class="skill-card">
           <h3>مجالات أعمل عليها</h3>
           <ul>
@@ -145,6 +216,7 @@
             <li>تطوير الألعاب</li>
           </ul>
         </div>
+
         <div class="skill-card">
           <h3>الأدوات</h3>
           <ul>
@@ -153,117 +225,212 @@
             <li>Visual Studio Code</li>
           </ul>
         </div>
+
       </div>
     </section>
 
+    <!-- Projects -->
     <section id="projects" class="section container">
+
       <div class="section-heading">
         <p class="eyebrow">مشاريعي</p>
         <h2>نماذج من المشاريع التي عملت عليها.</h2>
       </div>
+
       <div class="projects-grid">
+
         <article class="project-card">
           <h3>Auvytrona</h3>
-          <p>الموقع الرسمي للشركة، ويجمع بين التعريف بالهوية التقنية ومجالات العمل والمشروعات والحضور الرقمي.</p>
+          <p>
+            الموقع الرسمي للشركة، ويجمع بين التعريف بالهوية التقنية
+            ومجالات العمل والمشروعات والحضور الرقمي.
+          </p>
           <span class="project-status">هذا الموقع</span>
         </article>
+
         <article class="project-card">
           <h3>منصة تبادل الكتب</h3>
-          <p>مشروع ويب تفاعلي لإدارة مكتبة كتب، مع واجهة لعرض الكتب وإضافة كتاب جديد عبر خادم Node.js.</p>
-          <a href="https://drive.google.com/drive/folders/1zfQQXDmmA9fMu6MG0vn1FxheqdOA0C3A" target="_blank"
-            rel="noreferrer" class="project-status">عرض المشروع</a>
+          <p>
+            مشروع ويب تفاعلي لإدارة مكتبة كتب، مع واجهة لعرض الكتب
+            وإضافة كتاب جديد عبر خادم Node.js.
+          </p>
+          <a href="https://drive.google.com/drive/folders/1zfQQXDmmA9fMu6MG0vn1FxheqdOA0C3A"
+             target="_blank" rel="noreferrer" class="project-status">
+            عرض المشروع
+          </a>
         </article>
+
         <article class="project-card">
           <h3>منصة EduBell</h3>
-          <p>واجهة لإدارة الحصص المدرسية وتنظيم الوقت، بتصميم عصري يسهّل الوصول إلى المعلومات.</p>
-          <a href="https://drive.google.com/drive/folders/1zfQQXDmmA9fMu6MG0vn1FxheqdOA0C3A" target="_blank"
-            rel="noreferrer" class="project-status">عرض المشروع</a>
+          <p>
+            واجهة لإدارة الحصص المدرسية وتنظيم الوقت،
+            بتصميم عصري يسهّل الوصول إلى المعلومات.
+          </p>
+          <a href="https://drive.google.com/drive/folders/1zfQQXDmmA9fMu6MG0vn1FxheqdOA0C3A"
+             target="_blank" rel="noreferrer" class="project-status">
+            عرض المشروع
+          </a>
         </article>
-         <article class="project-card">
+
+        <article class="project-card">
           <h3>منصة The First Target</h3>
-          <p>موقع يساعد الطلاب على المذاكرة وتنظيم وقتهم، ويقدّم أدوات عملية لدعم رحلتهم الدراسية.</p>
-          <a href="https://ahmadhamdyelfardy.github.io/The-First-Target/" target="_blank" rel="noreferrer" class="project-status">عرض المشروع</a>
+          <p>
+            موقع يساعد الطلاب على المذاكرة وتنظيم وقتهم،
+            ويقدّم أدوات عملية لدعم رحلتهم الدراسية.
+          </p>
+          <a href="https://ahmadhamdyelfardy.github.io/The-First-Target/"
+             target="_blank" rel="noreferrer" class="project-status">
+            عرض المشروع
+          </a>
         </article>
+
       </div>
     </section>
 
+    <!-- Experience -->
     <section id="experience" class="section container">
+
       <div class="section-heading">
         <p class="eyebrow">رحلتي</p>
         <h2>من التعلّم والتجربة إلى تأسيس شركتي الخاصة.</h2>
       </div>
+
       <div class="timeline">
+
         <div class="timeline-item">
           <h3>بداية التعلّم</h3>
           <span>2022 - حتى الآن</span>
-          <p>بدأت بتعلم تطوير المواقع والألعاب، وواصلت بناء مشروعات شخصية وتطوير مهاراتي بالتجربة.</p>
+          <p>
+            بدأت بتعلم تطوير المواقع والألعاب،
+            وواصلت بناء مشروعات شخصية وتطوير مهاراتي بالتجربة.
+          </p>
         </div>
+
         <div class="timeline-item">
           <h3>تأسيس Auvytrona</h3>
           <span>2025 - حتى الآن</span>
-          <p>أسست Auvytrona لتكون علامة تقنية أعمل من خلالها على تطوير المواقع والمشروعات والحلول الرقمية.</p>
+          <p>
+            أسست Auvytrona لتكون علامة تقنية أعمل من خلالها
+            على تطوير المواقع والمشروعات والحلول الرقمية.
+          </p>
         </div>
-       
+
       </div>
     </section>
 
+    <!-- Services -->
     <section id="services" class="section container">
+
       <div class="section-heading">
         <p class="eyebrow">خدمات أقدمها</p>
         <h2>أساعدك على تطوير فكرتك إلى موقع أو منتج رقمي.</h2>
       </div>
+
       <div class="services-grid">
+
         <div class="service-card">
           <h3>تطوير مواقع الويب</h3>
-          <p>أصمم وأطوّر مواقع متجاوبة تعرض مشروعك بوضوح وتمنح زوارك تجربة استخدام سلسة.</p>
+          <p>
+            أصمم وأطوّر مواقع متجاوبة تعرض مشروعك بوضوح
+            وتمنح زوارك تجربة استخدام سلسة.
+          </p>
         </div>
-        
+
         <div class="service-card">
           <h3>منصات وتطبيقات ويب</h3>
-          <p>أبني واجهات تفاعلية وأدوات رقمية تسهّل تجربة المستخدم وإنجاز المهام.</p>
+          <p>
+            أبني واجهات تفاعلية وأدوات رقمية
+            تسهّل تجربة المستخدم وإنجاز المهام.
+          </p>
         </div>
-        
+
         <div class="service-card">
           <h3>مشاريع تعليمية وتفاعلية</h3>
-          <p>أطوّر حلولًا رقمية تساعد على تنظيم التعلم وتقديم المحتوى بطريقة عملية ومبسطة.</p>
+          <p>
+            أطوّر حلولًا رقمية تساعد على تنظيم التعلم
+            وتقديم المحتوى بطريقة عملية ومبسطة.
+          </p>
         </div>
+
         <div class="service-card">
           <h3>تطوير الألعاب</h3>
-          <p>أبني نماذج وتجارب ألعاب باستخدام Godot، من الفكرة إلى تجربة قابلة للعب.</p>
+          <p>
+            أبني نماذج وتجارب ألعاب باستخدام Godot،
+            من الفكرة إلى تجربة قابلة للعب.
+          </p>
         </div>
-      </div>
 
+      </div>
     </section>
 
-    
-
+    <!-- Goal -->
     <section class="section container">
+
       <div class="section-heading">
         <p class="eyebrow">طموحي</p>
         <h2>أستخدم التقنية لصنع مشاريع مفيدة وقريبة من الناس.</h2>
       </div>
+
       <div class="card goal-card">
         <p>
-          أطمح إلى تطوير منتجات رقمية مفيدة، والمساهمة في نشر التعليم التقني، مع الاستمرار في التعلم والابتكار وبناء تجارب يثق بها المستخدم.
+          أطمح إلى تطوير منتجات رقمية مفيدة،
+          والمساهمة في نشر التعليم التقني،
+          مع الاستمرار في التعلم والابتكار وبناء تجارب يثق بها المستخدم.
         </p>
       </div>
+
     </section>
 
+    <!-- Contact -->
     <section id="contact" class="section container">
+
       <div class="section-heading">
         <p class="eyebrow">تواصل معي</p>
         <h2>عندك فكرة أو مشروع؟ يسعدني أسمع منك.</h2>
       </div>
+
       <div class="contact-grid">
+
         <div class="card contact-info">
           <h3>بيانات التواصل</h3>
+
           <ul>
-            
-            <li><strong>البريد:</strong> <a href="mailto:felplayer2@gmail.com">felplayer2@gmail.com</a></li>
-            <li><strong>YouTube:</strong> <a href="https://www.youtube.com/channel/UChQQ_IgxOnQxtePBaY5A1ZQ" target="_blank" rel="noopener noreferrer">قناة Auvytrona</a></li>
-            <li><strong>TikTok:</strong> <a href="https://www.tiktok.com/@auvytrona" target="_blank" rel="noopener noreferrer">@auvytrona</a></li>
-            <li><strong>Facebook:</strong> <a href="https://www.facebook.com/profile.php?id=61597207097106" target="_blank" rel="noopener noreferrer">صفحة Auvytrona</a></li>
-            <li><strong>Instagram:</strong> <a href="https://www.instagram.com/auvytrona/" target="_blank" rel="noopener noreferrer">@auvytrona</a></li>
+            <li>
+              <strong>البريد:</strong>
+              <a href="mailto:felplayer2@gmail.com">felplayer2@gmail.com</a>
+            </li>
+
+            <li>
+              <strong>YouTube:</strong>
+              <a href="https://www.youtube.com/channel/UChQQ_IgxOnQxtePBaY5A1ZQ"
+                 target="_blank" rel="noopener noreferrer">
+                قناة Auvytrona
+              </a>
+            </li>
+
+            <li>
+              <strong>TikTok:</strong>
+              <a href="https://www.tiktok.com/@auvytrona"
+                 target="_blank" rel="noopener noreferrer">
+                @auvytrona
+              </a>
+            </li>
+
+            <li>
+              <strong>Facebook:</strong>
+              <a href="https://www.facebook.com/profile.php?id=61597207097106"
+                 target="_blank" rel="noopener noreferrer">
+                صفحة Auvytrona
+              </a>
+            </li>
+
+            <li>
+              <strong>Instagram:</strong>
+              <a href="https://www.instagram.com/auvytrona/"
+                 target="_blank" rel="noopener noreferrer">
+                @auvytrona
+              </a>
+            </li>
           </ul>
         </div>
 
@@ -275,39 +442,64 @@
           <button type="submit" class="btn btn-primary">إرسال الرسالة</button>
           <p class="form-status" id="formStatus"></p>
         </form>
+
       </div>
     </section>
 
+    <!-- Social -->
     <section id="social" class="section container">
+
       <div class="section-heading">
         <p class="eyebrow">قنوات Auvytrona</p>
         <h2>تابع الشركة على منصات التواصل الاجتماعي.</h2>
       </div>
+
       <div class="social-links">
-        <a class="social-link youtube" href="https://www.youtube.com/channel/UChQQ_IgxOnQxtePBaY5A1ZQ" target="_blank" rel="noopener noreferrer">
-          <span class="social-symbol">▶</span><span><strong>YouTube</strong><small>شاهد قناتنا</small></span>
+
+        <a class="social-link youtube"
+           href="https://www.youtube.com/channel/UChQQ_IgxOnQxtePBaY5A1ZQ"
+           target="_blank" rel="noopener noreferrer">
+          <span class="social-symbol">▶</span>
+          <span><strong>YouTube</strong><small>شاهد قناتنا</small></span>
         </a>
-        <a class="social-link tiktok" href="https://www.tiktok.com/@auvytrona" target="_blank" rel="noopener noreferrer">
-          <span class="social-symbol">♪</span><span><strong>TikTok</strong><small>@auvytrona</small></span>
+
+        <a class="social-link tiktok"
+           href="https://www.tiktok.com/@auvytrona"
+           target="_blank" rel="noopener noreferrer">
+          <span class="social-symbol">♪</span>
+          <span><strong>TikTok</strong><small>@auvytrona</small></span>
         </a>
-        <a class="social-link facebook" href="https://www.facebook.com/profile.php?id=61597207097106" target="_blank" rel="noopener noreferrer">
-          <span class="social-symbol">f</span><span><strong>Facebook</strong><small>صفحتنا الرسمية</small></span>
+
+        <a class="social-link facebook"
+           href="https://www.facebook.com/profile.php?id=61597207097106"
+           target="_blank" rel="noopener noreferrer">
+          <span class="social-symbol">f</span>
+          <span><strong>Facebook</strong><small>صفحتنا الرسمية</small></span>
         </a>
-        <a class="social-link instagram" href="https://www.instagram.com/auvytrona/" target="_blank" rel="noopener noreferrer">
-          <span class="social-symbol">◎</span><span><strong>Instagram</strong><small>@auvytrona</small></span>
+
+        <a class="social-link instagram"
+           href="https://www.instagram.com/auvytrona/"
+           target="_blank" rel="noopener noreferrer">
+          <span class="social-symbol">◎</span>
+          <span><strong>Instagram</strong><small>@auvytrona</small></span>
         </a>
+
       </div>
     </section>
 
   </main>
 
+  <!-- Footer -->
   <footer class="footer">
     <div class="container footer-content">
-     <a href="#home">Auvytrona — BUILD BEYOND LIMITS · العودة للأعلى ↑</a>
+      <a href="#home">
+        Auvytrona — BUILD BEYOND LIMITS · العودة للأعلى ↑
+      </a>
     </div>
   </footer>
 
-  <script src="script.js"></script>
-  
+  <!-- JavaScript -->
+  <script src="./script.js"></script>
+
 </body>
 </html>
